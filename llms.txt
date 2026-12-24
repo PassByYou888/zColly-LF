@@ -1,0 +1,40 @@
+# zColly-LF
+
+> gocolly/colly v2.3.0 general-purpose Go crawler exposed to Pascal (and future languages) through LingoFuse. App "Colly", endpoint ipc:colly, JSON envelope v1.
+
+## What it provides
+
+- `colly.fetch`: single-page fetch with title, text, status, links, content type and zero-copy blob summary.
+- `colly.extract`: CSS selector extraction (`row_selector`, up to 30 fields, `attr`, `all`).
+- `colly.crawl`: colly Collector/OnHTML/OnResponse/OnError/LimitRule/Async crawl with depth/page/delay/parallelism limits.
+- `colly.links`: deduplicated link set with internal/external counts.
+- `colly.audit`: batch HTTP and SEO audit for up to 20 URLs (status, title, meta, canonical, OG, H1, alt, links, word count).
+- `colly.robots`: robots.txt rule parsing and URL allow/block checks.
+- `colly.sitemap`: standard `<urlset>` sitemap XML generation.
+- `colly.contacts`: emails, social links, external domains, assets and external links.
+- `save_blob=true`: result summaries written to spool files for zero-copy mapping in Pascal.
+- Seven Pascal client units under `clients/pascal/`; FPC 3.2.2 and Delphi 37 compatible.
+
+## Demos
+
+- 1 CLI workbench: 1528 AllInOne.
+- 11 Lazarus/FPC real-world GUI demos: 1529 SiteMapper, 1530 CatalogCollector, 1531 PriceMonitor, 1532 QuoteExtractor, 1533 PaginationHarvester, 1534 LinkAuditor, 1535 SeoInspector, 1536 RobotsChecker, 1537 SitemapBuilder, 1538 ContactExtractor, 1539 PoliteBench.
+- 1 Delphi compatibility demo: 1540 DelphiCompat.
+- Demo sources and real screenshots: `demos/pascal/`.
+- Demo evidence: 1528 CLI `CLI_ALL 13/13`; 1529-1539 exit code 0 with `DEMO_OK`; 1540 prints `DELPHI_COMPAT 10/10`, `DELPHI_COMPAT_OK`.
+
+## Entry points
+
+- `README.md` / `README_en.md`: overview, API summary, build steps, statistics, screenshots.
+- `docs/API.md`: request/response fields and error codes.
+- `docs/PASCAL_CLIENT.md`: Pascal units, facade, blob usage, compile notes.
+- `docs/BUILD_AND_RUN.md`: environment, service start, smoke, demo build/run commands.
+- `docs/ECOSYSTEM.md`: position among z-series crawler bridges and gocolly/colly.
+- `THIRD_PARTY_NOTICES.md`: licenses and runtime dependencies.
+- `tests/lf_client_smoke.py`: 19-check LingoFuse service smoke.
+
+## Dependency boundaries
+
+- Go: gocolly/colly v2.3.0 plus module dependencies; no GPU, no model weights. A standalone `collyworker.exe` is built locally and not committed.
+- LingoFuse runtime DLLs and Python package are local installations, not committed.
+- Pascal demos need FPC 3.2.2, Lazarus LCL and local Z core units; Delphi 37 is optional for 1540.
