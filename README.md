@@ -1,5 +1,9 @@
 # zColly-LF
 
+> **Z 系开源项目导航**：本项目属于 Z 系开源生态。项目入口 [zpascal.net](https://zpascal.net) · 能力与下载总览 [zpascal.net](https://zpascal.net/) · 桌面工作台 [Z-Studio](https://zpascal.net/zstudio.html) · 开源主页 [GitHub @PassByYou888](https://github.com/PassByYou888) · 问题反馈 [Issues](https://github.com/PassByYou888/zColly-LF/issues)
+
+> 中文版：[README.md](README.md) | English version: [README_en.md](README_en.md)
+
 把 **gocolly/colly v2.3.0** 的 Go 通用爬虫能力，通过 **LingoFuse** 接入 **Pascal** 的多语言接口工程：服务端固定为 LingoFuse JSON v1 协议（App `Colly`，端点 `ipc:colly`），今天只有 Pascal 客户端，未来可按同一协议接入 30 多种语言。
 
 ## 能做什么
