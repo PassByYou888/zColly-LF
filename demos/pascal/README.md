@@ -60,3 +60,20 @@ powershell -ExecutionPolicy Bypass -File build_q_demo.ps1
 ## 本次实跑记录
 
 2026-12-25 编译并实跑：1528 CLI 13/13；1529–1539 共 11 个图形 Demo 全部退出码 0 且日志 `DEMO_OK`；1540 Delphi 兼容示例 10/10 且输出 `DELPHI_COMPAT_OK`。仓库 `screenshots\` 归档 11 张真实 PNG 截图；Q 盘工作副本另保留每个 Demo 的 result JSON 与 run.log。
+
+
+## 2026-12-25 补充实际应用 Demo（1589–1591，实跑与截图）
+
+本次全部新增 Demo 均按知识库 UI 刚性红线用 `.lfm` + `.pas` 成对实现（`{$R *.lfm}`、`Application.Scaled := False`、正文 `Font.Height = -16`），全部经 `lazbuild` 编译并通过 `--auto` 实跑，日志末尾 `DEMO_OK`；截图为真实窗口 PNG（归档在 `screenshots\`），业务导出文件写在 Q 盘工作副本的 `Binary\`。
+
+- **1589 `_1589_zColly_NewsDigest`** — 技术新闻摘要器：抽取 python.org 博客新闻列表并导出 CSV；实跑：采集 14 条新闻，导出 news_digest.csv；截图 `screenshots\1589_zColly_NewsDigest.png`。
+- **1590 `_1590_zColly_PageHealthBoard`** — 站点健康巡检板：5 个 URL 批量体检，含 1 个真实 404；实跑：巡检 5 页：HTTP 2xx 4 页，异常 1 页；截图 `screenshots\1590_zColly_PageHealthBoard.png`。
+- **1591 `_1591_zColly_PageReader`** — 清爽阅读器：单页正文抽取并归档阅读稿；实跑：阅读稿 page_reader.txt：HTTP 200，正文 1460 字符，22 条链接；截图 `screenshots\1591_zColly_PageReader.png`。
+
+常用运行方式（示例）：
+
+```powershell
+.\Binary\_1589_zColly_NewsDigest.exe --auto --base=<demo-dir> --json=result.json --log=run.log --shot=screen.png
+```
+
+每个新增 GUI Demo 都接受 `--auto --base=<demo-dir> --json=<result.json> --log=<run.log> --shot=<screen.png>`，并支持 `--url=` / `--input1=` / `--extra=` / `--input2=` 覆盖默认输入；默认值均指向可访问的真实公开站点，可直接点击窗口按钮复跑。

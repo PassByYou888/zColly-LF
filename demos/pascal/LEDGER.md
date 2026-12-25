@@ -15,3 +15,11 @@
 - **1540 DelphiCompat**：info/health/fetch/extract/audit/robots/sitemap/contacts，`DELPHI_COMPAT 10/10`，`DELPHI_COMPAT_OK`。
 
 全部截图均为自动运行后的真实窗口截图，归档在 `screenshots\`；业务导出文件位于 `Binary\`。Q 盘工作副本另保留每个 Demo 的 result JSON 与 run.log。
+
+## 补充 Demo 验收（2026-12-25，1589–1591）
+
+- **1589 NewsDigest**：技术新闻摘要器：抽取 python.org 博客新闻列表并导出 CSV；实跑结果：采集 14 条新闻，导出 news_digest.csv；`DEMO_OK`；截图 `screenshots\1589_zColly_NewsDigest.png`。
+- **1590 PageHealthBoard**：站点健康巡检板：5 个 URL 批量体检，含 1 个真实 404；实跑结果：巡检 5 页：HTTP 2xx 4 页，异常 1 页；`DEMO_OK`；截图 `screenshots\1590_zColly_PageHealthBoard.png`。
+- **1591 PageReader**：清爽阅读器：单页正文抽取并归档阅读稿；实跑结果：阅读稿 page_reader.txt：HTTP 200，正文 1460 字符，22 条链接；`DEMO_OK`；截图 `screenshots\1591_zColly_PageReader.png`。
+
+新增 GUI 均为 `.lfm` + `.pas` 成对实现并通过实机复验，源码与截图已同步到 `demos\pascal\`；Q 盘工作副本保留各自的 `result.json` 与 `run.log`。

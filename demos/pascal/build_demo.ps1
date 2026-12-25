@@ -59,7 +59,10 @@ $projects = @(
     '_1536_zColly_RobotsChecker\_1536_zColly_RobotsChecker.lpi',
     '_1537_zColly_SitemapBuilder\_1537_zColly_SitemapBuilder.lpi',
     '_1538_zColly_ContactExtractor\_1538_zColly_ContactExtractor.lpi',
-    '_1539_zColly_PoliteBench\_1539_zColly_PoliteBench.lpi'
+    '_1539_zColly_PoliteBench\_1539_zColly_PoliteBench.lpi',
+    '_1589_zColly_NewsDigest\_1589_zColly_NewsDigest.lpi',
+    '_1590_zColly_PageHealthBoard\_1590_zColly_PageHealthBoard.lpi',
+    '_1591_zColly_PageReader\_1591_zColly_PageReader.lpi'
 )
 Push-Location $root
 try {

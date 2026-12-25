@@ -68,7 +68,7 @@ Error codes: `BAD_REQUEST`, `INVALID_URL`, `INVALID_RULE`, `BACKEND_UNAVAILABLE`
 - `src\collylf\` — `config.py`, `proto.py`, `rules.py`, `engine.py`, `lfbridge.py`.
 - `src\go\collyworker\` — Go colly worker (`main.go`, `go.mod`, `go.sum`).
 - `clients\pascal\` — `Colly.Types`, `Colly.Json`, `Colly.Protocol`, `Colly.Client`, `Colly.Blob`, `Colly.Service.Manager`, `Colly.Facade` plus `lf\` bindings.
-- `demos\pascal\` — one CLI workbench (1528), eleven real-world Lazarus/FPC demos (1529–1539), one Delphi compatibility demo (1540), shared demo kit, real screenshots and docs.
+- `demos\pascal\` — one CLI workbench (1528), fourteen real-world Lazarus/FPC demos (1529–1539, 1589–1591), one Delphi compatibility demo (1540), shared demo kit, real screenshots and docs.
 - `docs\` — `API.md`, `PASCAL_CLIENT.md`, `BUILD_AND_RUN.md`, `ECOSYSTEM.md`.
 - `tests\lf_client_smoke.py` — 19-check LingoFuse end-to-end smoke.
 

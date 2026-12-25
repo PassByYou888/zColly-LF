@@ -76,7 +76,7 @@ demos\pascal\Binary\_1529_zColly_SiteMapper.exe --auto --base=<repo-dir>
 - `src\collylf\`：`config.py`、`proto.py`、`rules.py`、`engine.py`（任务队列、信号量并发、超时、spool 清理与 blob）、`lfbridge.py`。
 - `src\go\collyworker\`：Go worker（`main.go`、`go.mod`、`go.sum`），真正使用 colly v2 Collector 完成 8 种 mode。
 - `clients\pascal\`：`Colly.Types`、`Colly.Json`、`Colly.Protocol`、`Colly.Client`、`Colly.Blob`、`Colly.Service.Manager`、`Colly.Facade` 与 `lf\` 绑定。
-- `demos\pascal\`：1 个命令行工作台（1528）、11 个实际应用 Lazarus/FPC Demo（1529–1539）、1 个 Delphi 兼容示例（1540）、共享 Demo Kit、实跑截图与说明。
+- `demos\pascal\`：1 个命令行工作台（1528）、14 个实际应用 Lazarus/FPC Demo（1529–1539、1589–1591）、1 个 Delphi 兼容示例（1540）、共享 Demo Kit、实跑截图与说明。
 - `docs\`：`API.md`、`PASCAL_CLIENT.md`、`BUILD_AND_RUN.md`、`ECOSYSTEM.md`。
 - `tests\lf_client_smoke.py`（19 项 LingoFuse 端到端冒烟）、`scripts\start_service.ps1`、`source-data\`、`requirements\`、`LICENSES\`、`THIRD_PARTY_NOTICES.md`、`LICENSE`、`llms.txt`。
 
