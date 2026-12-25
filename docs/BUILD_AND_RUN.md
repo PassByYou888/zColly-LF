@@ -44,17 +44,16 @@ Expected: `LF_SMOKE_OK 19/19`.
 Pascal client smoke (optional, requires FPC and Z core units):
 
 ```powershell
-fpc -Mdelphi -Fu. -Fu.<zcore-dir> -Fu.lf -FU<dcu-dir> -o<exe> colly_client_smoke.pas
+fpc -Mdelphi -Fu. -Fu.<repo>\demos\pascal\zcore -Fu.lf -FU<dcu-dir> -o<exe> colly_client_smoke.pas
 ```
 
 Expected: `COLLY_CLIENT_SMOKE 15/15`, `COLLY_CLIENT_OK`.
 
 ## 4. Build the Pascal demos
 
-Requirements: FPC 3.2.2, Lazarus with LCL, and Z core units. For the optional Delphi demo, Delphi 37 Win64 (`dcc64`) must be installed.
+Requirements: FPC 3.2.2 and Lazarus with LCL. The complete Z core library is bundled in the repository at `demos\pascal\zcore`. For the optional Delphi demo, Delphi 37 Win64 (`dcc64`) must be installed.
 
 ```powershell
-$env:Z_CORE_DIR = '<directory containing Z.Core.pas>'
 powershell -File demos\pascal\build_demo.ps1
 ```
 
