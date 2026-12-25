@@ -1,5 +1,9 @@
 # zColly-LF
 
+> **Z-series open-source navigation**: this project is part of the Z-series open-source ecosystem. Project entry [zpascal.net](https://zpascal.net) · Capability and download overview [zpascal.net](https://zpascal.net/) · Desktop workbench [Z-Studio](https://zpascal.net/zstudio.html) · GitHub [@PassByYou888](https://github.com/PassByYou888) · Feedback [Issues](https://github.com/PassByYou888/zColly-LF/issues)
+
+> Chinese version: [README.md](README.md) | English version: [README_en.md](README_en.md)
+
 A general-purpose Go crawler powered by **gocolly/colly v2.3.0**, exposed to **Pascal** (and future languages) through **LingoFuse**. The service speaks a language-neutral JSON v1 envelope (App `Colly`, endpoint `ipc:colly`); Pascal is the first client, with 30+ other language bindings planned on the same protocol.
 
 ## What it does
